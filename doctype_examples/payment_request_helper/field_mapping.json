@@ -1,0 +1,18 @@
+{
+  "purpose": "Field mapping used when a custom document creates ERPNext Payment Request",
+  "source_fields": {
+    "company": "Company",
+    "employee": "Party when party_type is Employee",
+    "amount": "Payment Request grand_total",
+    "doctype": "reference_doctype",
+    "name": "reference_name"
+  },
+  "target_doctype": "Payment Request",
+  "target_fields": {
+    "payment_request_type": "Outward",
+    "party_type": "Employee",
+    "reference_doctype": "Source DocType",
+    "reference_name": "Source Document Name",
+    "grand_total": "Source Amount"
+  }
+}

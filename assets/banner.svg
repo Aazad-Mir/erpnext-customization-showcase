@@ -1,0 +1,20 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1280" height="420" rx="34" fill="#07111F"/>
+<circle cx="1080" cy="80" r="230" fill="#00D1FF" opacity=".12"/>
+<circle cx="140" cy="360" r="250" fill="#19F5AA" opacity=".10"/>
+<path d="M0 330C210 250 360 360 540 290C730 215 930 220 1280 130V420H0V330Z" fill="#0B2A3E" opacity=".72"/>
+<path d="M96 105H233V139H135V185H220V219H135V315H96V105Z" fill="#5DF3FF"/>
+<path d="M274 105H347C398 105 433 135 433 183C433 230 398 260 347 260H313V315H274V105ZM343 227C376 227 393 211 393 183C393 156 376 139 343 139H313V227H343Z" fill="white"/>
+<path d="M482 105H626V139H521V191H615V225H521V281H631V315H482V105Z" fill="white"/>
+<path d="M687 105H764C817 105 850 133 850 178C850 210 834 233 807 245L857 315H811L766 252H726V315H687V105ZM761 219C793 219 810 205 810 179C810 153 793 139 761 139H726V219H761Z" fill="white"/>
+<text x="96" y="372" fill="#B9D5E8" font-family="Arial, sans-serif" font-size="24" font-weight="700">ERPNext Customization Showcase • Workflows • Reports • Client Scripts • Server Scripts • Print Formats</text>
+<text x="528" y="142" fill="#5DF3FF" font-family="Arial, sans-serif" font-size="22" font-weight="700">Aazad Mir</text>
+<text x="528" y="178" fill="white" font-family="Arial, sans-serif" font-size="46" font-weight="800">Business-ready ERPNext customizations</text>
+<text x="528" y="226" fill="#B9D5E8" font-family="Arial, sans-serif" font-size="24">Sanitized examples for real HR, Finance, and Operations workflows</text>
+<rect x="528" y="262" width="155" height="42" rx="21" fill="#00D1FF"/>
+<text x="555" y="290" fill="#07111F" font-family="Arial, sans-serif" font-size="16" font-weight="800">ERPNext</text>
+<rect x="704" y="262" width="132" height="42" rx="21" fill="#19F5AA"/>
+<text x="733" y="290" fill="#07111F" font-family="Arial, sans-serif" font-size="16" font-weight="800">Frappe</text>
+<rect x="858" y="262" width="152" height="42" rx="21" fill="#FFFFFF"/>
+<text x="889" y="290" fill="#07111F" font-family="Arial, sans-serif" font-size="16" font-weight="800">Workflows</text>
+</svg>

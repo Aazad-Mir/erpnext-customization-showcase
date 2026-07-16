@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.key
+*.pem
+*.env
+site_config.json
+common_site_config.json
+
+# Backups
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz

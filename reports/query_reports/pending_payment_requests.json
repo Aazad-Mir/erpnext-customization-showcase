@@ -1,0 +1,19 @@
+{
+  "doctype": "Report",
+  "name": "Pending Payment Requests",
+  "ref_doctype": "Iqama Renewal Request",
+  "report_type": "Query Report",
+  "is_standard": "No",
+  "module": "Custom",
+  "roles": [
+    {
+      "role": "Accounts User"
+    },
+    {
+      "role": "Accounts Manager"
+    },
+    {
+      "role": "System Manager"
+    }
+  ]
+}

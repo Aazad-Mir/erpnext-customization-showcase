@@ -1,0 +1,66 @@
+{
+  "doctype": "Workflow",
+  "workflow_name": "Iqama Renewal Approval Workflow",
+  "document_type": "Iqama Renewal Request",
+  "is_active": 1,
+  "workflow_state_field": "workflow_state",
+  "states": [
+    {
+      "state": "Draft",
+      "doc_status": 0,
+      "allow_edit": "HR User"
+    },
+    {
+      "state": "HR Review",
+      "doc_status": 0,
+      "allow_edit": "HR Manager"
+    },
+    {
+      "state": "GM Approval",
+      "doc_status": 0,
+      "allow_edit": "General Manager"
+    },
+    {
+      "state": "Approved",
+      "doc_status": 0,
+      "allow_edit": "Accounts User"
+    },
+    {
+      "state": "Rejected",
+      "doc_status": 0,
+      "allow_edit": "HR User"
+    }
+  ],
+  "transitions": [
+    {
+      "state": "Draft",
+      "action": "Submit for Review",
+      "next_state": "HR Review",
+      "allowed": "HR User"
+    },
+    {
+      "state": "HR Review",
+      "action": "Approve HR",
+      "next_state": "GM Approval",
+      "allowed": "HR Manager"
+    },
+    {
+      "state": "HR Review",
+      "action": "Reject",
+      "next_state": "Rejected",
+      "allowed": "HR Manager"
+    },
+    {
+      "state": "GM Approval",
+      "action": "Approve",
+      "next_state": "Approved",
+      "allowed": "General Manager"
+    },
+    {
+      "state": "GM Approval",
+      "action": "Reject",
+      "next_state": "Rejected",
+      "allowed": "General Manager"
+    }
+  ]
+}

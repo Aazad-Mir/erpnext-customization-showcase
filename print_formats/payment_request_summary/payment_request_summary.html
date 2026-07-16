@@ -1,0 +1,35 @@
+<!-- ERPNext Print Format Example: Payment Request Summary -->
+<div class="print-format">
+  <div class="header">
+    <h1>Payment Request Summary</h1>
+    <p>Reference: {{ doc.reference_doctype }} / {{ doc.reference_name }}</p>
+  </div>
+
+  <table class="details">
+    <tr>
+      <th>Payment Request</th>
+      <td>{{ doc.name }}</td>
+    </tr>
+    <tr>
+      <th>Company</th>
+      <td>{{ doc.company }}</td>
+    </tr>
+    <tr>
+      <th>Party Type</th>
+      <td>{{ doc.party_type }}</td>
+    </tr>
+    <tr>
+      <th>Party</th>
+      <td>{{ doc.party }}</td>
+    </tr>
+    <tr>
+      <th>Amount</th>
+      <td>{{ frappe.utils.fmt_money(doc.grand_total, currency=doc.currency) }}</td>
+    </tr>
+  </table>
+
+  <div class="remarks">
+    <strong>Remarks:</strong>
+    <p>{{ doc.remarks or doc.custom_remarks or '' }}</p>
+  </div>
+</div>
